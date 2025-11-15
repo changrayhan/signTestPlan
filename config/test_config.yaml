@@ -1,0 +1,27 @@
+# 签名算法测试系统配置文件
+
+# 性能测试配置
+performance_iterations: 100  # 性能测试的迭代次数（建议值：50-200）
+
+# 安全性测试配置
+max_forgery_attempts: 1000  # EUF-CMA测试中的最大伪造尝试次数（实际NIST要求2^64，这里使用简化版本）
+
+# 测试消息集合（可选，如果为null则使用默认消息集）
+test_messages: null
+# 示例：
+# test_messages:
+#   - ""  # 空消息
+#   - "Hello World!"  # ASCII消息
+#   - "测试消息"  # UTF-8消息
+#   - "A" * 100  # 长消息
+
+# 输出配置
+output_format:
+  - json
+  - markdown
+
+# 参数集测试配置
+param_testing:
+  test_all_params: true  # 是否测试所有参数集
+  param_filter: null  # 参数集过滤规则（正则表达式），null表示不过滤
+

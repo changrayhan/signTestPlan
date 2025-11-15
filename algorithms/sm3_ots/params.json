@@ -1,0 +1,21 @@
+{
+  "description": "SM3-OTS: 基于国密算法SM3的紧凑型后量子一次签名方案",
+  "version": "1.0.0",
+  "author": "SM3-OTS Implementation",
+  "default": "default",
+  "params": [
+    {
+      "name": "default",
+      "description": "默认参数集：安全参数n=256 bits，48个哈希链",
+      "security_level": "128",
+      "n": 256,
+      "num_chains": 48,
+      "chain_length": 255,
+      "private_key_blocks": 48,
+      "public_key_blocks": 48,
+      "signature_blocks": 48,
+      "block_size": 32
+    }
+  ]
+}
+
